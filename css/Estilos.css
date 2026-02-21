@@ -1,0 +1,94 @@
+.padre {
+    text-align: center;
+}
+
+#contenedor {
+    width: 200px;
+    height: 200px;
+    border: 2px solid;
+    border-radius: 40px;
+    box-shadow: 1px 5px 10px #000;
+    position: relative;
+}
+
+#Modos {
+    color: white;
+    background-color: #000;
+    border: none;
+    border-radius: 10px;
+    width: 90px;
+    height: 40px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    cursor: pointer;
+}
+
+.mover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.Mayor {
+    font-size: 3.5em;
+    margin-left: 10px;
+}
+
+.menor {
+    margin-left: 5px;
+    color: gray;
+}
+
+.circulo {
+    width: 20px;
+    border-radius: 100%;
+    background-color: #000;
+    color: gray;
+    margin-left: 5px;
+}
+
+#circulo {
+    width: 6px;
+    height: 6px;
+    border-radius: 100%;
+    background-color: #000;
+    border: 2px solid red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#Hora2 {
+    height: 40px;
+    width: 2px;
+    background-color: #000;
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    transform-origin: bottom;
+}
+
+#Minutos2 {
+    height: 50px;
+    width: 2px;
+    background-color: red;
+    position: absolute;
+    top: 24%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    transform-origin: bottom;
+}
+
+#Segundos {
+    height: 60px;
+    width: 2px;
+    background-color: aqua;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    transform-origin: bottom;
+}
